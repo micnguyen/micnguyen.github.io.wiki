@@ -4,3 +4,7 @@ Welcome to the micnguyen wiki!
 czxcxcz
 #hi
 ## hihi
+
+<https://github.com/micnguyen/micnguyen/wiki/New-Page>
+
+[[Link Text|New Page]]
